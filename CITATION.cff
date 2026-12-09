@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use MedClaw or MedClawBench, please cite the paper below."
+type: software
+title: "MedClaw"
+date-released: 2026-08-17
+url: "https://fyycs.github.io/medclaw/"
+repository-code: "https://github.com/fyyCS/medclaw"
+keywords:
+  - surgical-video
+  - medical-ai
+  - agent-harness
+  - video-reasoning
+  - benchmark
+  - multimodal
+authors:
+  - family-names: "Fan"
+    given-names: "Yingying"
+  - family-names: "Du"
+    given-names: "Penghui"
+  - family-names: "Zhu"
+    given-names: "Leyan"
+  - family-names: "He"
+    given-names: "Runze"
+  - family-names: "Wu"
+    given-names: "Zimeng"
+  - family-names: "Zhang"
+    given-names: "Yuxuan"
+  - family-names: "Chen"
+    given-names: "Liang"
+  - family-names: "Xie"
+    given-names: "Jiahao"
+  - family-names: "Wang"
+    given-names: "Jiangtang"
+  - family-names: "Shao"
+    given-names: "Shuai"
+  - family-names: "Yang"
+    given-names: "Anchao"
+  - family-names: "Bai"
+    given-names: "Yutong"
+  - family-names: "Wang"
+    given-names: "Yan"
+preferred-citation:
+  type: article
+  title: "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning"
+  authors:
+    - family-names: "Fan"
+      given-names: "Yingying"
+    - family-names: "Du"
+      given-names: "Penghui"
+    - family-names: "Zhu"
+      given-names: "Leyan"
+    - family-names: "He"
+      given-names: "Runze"
+    - family-names: "Wu"
+      given-names: "Zimeng"
+    - family-names: "Zhang"
+      given-names: "Yuxuan"
+    - family-names: "Chen"
+      given-names: "Liang"
+    - family-names: "Xie"
+      given-names: "Jiahao"
+    - family-names: "Wang"
+      given-names: "Jiangtang"
+    - family-names: "Shao"
+      given-names: "Shuai"
+    - family-names: "Yang"
+      given-names: "Anchao"
+    - family-names: "Bai"
+      given-names: "Yutong"
+    - family-names: "Wang"
+      given-names: "Yan"
+  year: 2026
+  journal: "arXiv preprint arXiv:2608.14015"
+  doi: "10.48550/arXiv.2608.14015"
+  url: "https://arxiv.org/abs/2608.14015"

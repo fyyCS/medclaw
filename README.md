@@ -50,6 +50,8 @@ answers ship with the benchmark file in the research repository.
 
 ## Citation
 
+Machine-readable citation metadata is available in [`CITATION.cff`](CITATION.cff).
+
 ```bibtex
 @misc{fan2026medclawheuristicagentharness,
       title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
